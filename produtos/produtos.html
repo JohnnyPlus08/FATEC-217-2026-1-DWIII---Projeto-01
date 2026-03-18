@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Produtos</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(180deg, #0f0c29, #302b63, #24243e);
+      color: white;
+      text-align: center;
+      margin: 0;
+      padding: 0;
+    }
+
+    h1 {
+      color: #ffcc00;
+      margin-top: 30px;
+      font-size: 50px;
+      text-shadow: 2px 2px 5px black;
+    }
+
+    .container {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 25px;
+      margin: 40px auto;
+      max-width: 1100px;
+    }
+
+    .card {
+      width: 260px;
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.2);
+      border-radius: 15px;
+      padding: 20px;
+      box-shadow: 0 0 15px rgba(255,152,0,0.2);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 0 20px #ff9800;
+    }
+
+    .card h2 {
+      color: #ffeb3b;
+    }
+
+    .card p {
+      font-size: 17px;
+      margin-bottom: 15px;
+    }
+
+    .card img {
+      width: 200px;
+      border-radius: 10px;
+      margin: 10px 0;
+    }
+
+    a.botao {
+      display: inline-block;
+      padding: 10px 20px;
+      background: #ff9800;
+      color: white;
+      text-decoration: none;
+      border-radius: 10px;
+      transition: 0.3s;
+    }
+
+    a.botao:hover {
+      background: #ffb74d;
+    }
+
+    .voltar {
+      margin-bottom: 40px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>Produtos</h1>
+
+  <div class="container">
+
+    <div class="card">
+      <h2>Camiseta Goku Clássico</h2>
+      <img src="imagens/classico.jpg">
+      <p>Modelo inspirado no uniforme tradicional do Goku.</p>
+ 
+      <a class="botao" href="prod1.html">Ver Detalhes</a>
+    </div>
+
+    <div class="card">
+      <h2>Camiseta Super Saiyajin</h2>
+      <img src="imagens/super.jpg">
+      <p>Transformação lendária.</p>
+      <a class="botao" href="prod2.html">Ver Detalhes</a>
+    </div>
+
+    <div class="card">
+      <h2>Camiseta Instinto Superior</h2>
+      <img src="imagens/instinto.jpg">
+      <p>Forma mais poderosa.</p>
+      <a class="botao" href="prod3.html">Ver Detalhes</a>
+    </div>
+
+  </div>
+
+  <div class="voltar">
+    <a class="botao" href="../index.html">Voltar ao Início</a>
+  </div>
+
+</body>
+</html>
